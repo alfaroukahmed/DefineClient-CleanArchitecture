@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DefineClient.Application/DefineClient.Application.csproj" />
+  <Project Path="DefineClient.Domain/DefineClient.Domain.csproj" />
+  <Project Path="DefineClient.Infrastructure/DefineClient.Infrastructure.csproj" />
+  <Project Path="DefineClient.WebApi/DefineClient.WebApi.csproj" />
+  <Project Path="DefineClientClean.Tests/DefineClientClean.Tests.csproj" Id="d501a04b-322b-41f2-81fd-33f321e12580" />
+</Solution>
